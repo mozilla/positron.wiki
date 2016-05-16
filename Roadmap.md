@@ -3,7 +3,8 @@
 Positron is an [Electron](https://github.com/electron/electron)-compatible
 runtime based on [Gecko](https://github.com/mozilla/gecko-dev). Its initial goal
 is to run [Tofino](https://github.com/mozilla/tofino), a browser interaction
-experiment, and provide an equivalent development environment to its developers.
+experiment, and provide an equivalent development environment and deployment
+toolchain to its developers.
 
 # Milestones to Tofino
 
