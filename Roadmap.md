@@ -1,6 +1,6 @@
 # Initial Goal
 
-Positron is an [Electron](https://github.com/electron/electron)-compatible runtime based on [Gecko](https://github.com/mozilla/gecko-dev). Its initial goal is to run [Tofino](https://github.com/mozilla/tofino), a browser interaction experiment, and provide an equivalent development environment and deployment toolchain to its developers.
+Positron is an [Electron](https://github.com/electron/electron)-compatible runtime based on [Gecko](https://github.com/mozilla/gecko-dev). Its initial goal is to run the [Tofino](https://github.com/mozilla/tofino) browser interaction experiment and provide an Electron-like development environment and deployment toolchain.
 
 # Milestones to Tofino
 
