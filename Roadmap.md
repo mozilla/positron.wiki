@@ -56,9 +56,9 @@ work if we've integrated Node in the previous milestone.)
 
 ## M5: Test Tofino
 
-Pass the Tofino test suite, which uses [Spectron](https://github.com/electron/spectron).
-
-This requires us to implement support for running Spectron tests against Gecko.
+Pass the Tofino test suites, which use [Mocha](http://mochajs.org/)
+and [Spectron](https://github.com/electron/spectron) to do both unit
+and integration testing.
 
 ## M6: Packaged Builds
 
