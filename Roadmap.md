@@ -32,6 +32,6 @@ Tofino registers keybindings and menus in the main process via Electron APIs, so
 
 Pass the Tofino test suites, which use [Mocha](http://mochajs.org/) and [Spectron](https://github.com/electron/spectron) to do both unit and integration testing.
 
-## M6: Building And Distribution
+## M6: Build And Distribute
 
 Build, distribute, and maintain prebuilt packages for running Electron apps on Positron, so Tofino developers can develop, test, and run Tofino on Positron as easily as they do it on Electron.
