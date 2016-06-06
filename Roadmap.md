@@ -4,13 +4,15 @@ Positron is an [Electron](https://github.com/electron/electron)-compatible runti
 
 # Milestones to Tofino
 
-## M1: Run Quick Start App **(DONE)**
+## M1: Run Quick Start App
+**(DONE)**
 
 Run the [Electron Quick Start app](http://electron.atom.io/docs/tutorial/quick-start/), including opening a browser window to the app's index.html page, opening Developer Tools for that window, dispatching events when the window closes, and handling `app.quit()`.
 
 This means implementing a Node-like module loader, stubbing the APIs that Quick Start entrains but doesn't actually need, and implementing the APIs that it does depend on, using [Gecko](https://github.com/mozilla/gecko-dev) and [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey) in place of [Blink](http://www.chromium.org/blink) and [V8](https://developers.google.com/v8/).
 
-## M2: Run Basic Browser App **(IN PROGRESS)**
+## M2: Run Basic Browser App
+**(IN PROGRESS)**
 
 Run an app that implements basic browsing functionality (i.e. the ability to load a web page at an arbitrary location and click links in it to traverse the web).
 
