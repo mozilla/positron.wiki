@@ -16,7 +16,7 @@ This means implementing a Node-like module loader, stubbing the APIs that Quick 
 
 Run an app that implements basic browsing functionality (i.e. the ability to load a web page at an arbitrary location and click links in it to traverse the web).
 
-This requires us to implement enough of the <webview> component on Gecko to support basic browsing functionality. It may also require us to implement some of the Electron APIs. A candidate for the app to use as the "basic browser app" is [k88hudson/browser](https://github.com/k88hudson/browser)).
+This requires us to implement enough of the <webview> component on Gecko to support basic browsing functionality. It may also require us to implement some of the Electron APIs. The app we're using as a "basic browser app" is the webview/browser/ app in https://github.com/hokein/electron-sample-apps.
 
 ## M3: Integrate Node
 
