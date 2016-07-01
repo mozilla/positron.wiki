@@ -12,13 +12,14 @@ Run the [Electron Quick Start app](http://electron.atom.io/docs/tutorial/quick-s
 This means implementing a Node-like module loader, stubbing the APIs that Quick Start entrains but doesn't actually need, and implementing the APIs that it does depend on, using [Gecko](https://github.com/mozilla/gecko-dev) and [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey) in place of [Blink](http://www.chromium.org/blink) and [V8](https://developers.google.com/v8/).
 
 ## M2: Run Basic Browser App
-**(IN PROGRESS)**
+**(DONE)**
 
 Run an app that implements basic browsing functionality (i.e. the ability to load a web page at an arbitrary location and click links in it to traverse the web).
 
 This requires us to implement enough of the <webview> component on Gecko to support basic browsing functionality. It may also require us to implement some of the Electron APIs. The app we're using as a "basic browser app" is the webview/browser/ app in https://github.com/hokein/electron-sample-apps.
 
 ## M3: Integrate Node
+**(IN PROGRESS)**
 
 Integrate Node into Positron so it loads the Quick Start and Basic Browser apps via the real Node module loader.
 
