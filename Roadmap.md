@@ -29,7 +29,7 @@ This involves integrating [SpiderNode](https://github.com/mozilla/spidernode) in
 
 Run Tofino in Positron, including its core and experimental browsing functionality.
 
-Tofino registers keybindings and menus in the main process via Electron APIs, so we'll need to implement those APIs. It also uses Node APIs in the main process and the User Agent service to access the filesystem, SQLite, etc.; but those APIs should just work™ if we've integrated Node in the previous milestone.
+Tofino registers keybindings and menus in the main process via Electron APIs, so we'll need to implement those APIs. It also uses Node APIs in the main process and the User Agent service to access the filesystem, SQLite, etc.; but the APIs in the main process should just work™ if we've integrated Node in the previous milestone. And the User Agent service now runs on its own bundled copy of Node, so Positron doesn't need to support that process.
 
 ## M5: Pass Tofino Test Suites
 
