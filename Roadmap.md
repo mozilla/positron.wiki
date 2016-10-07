@@ -19,13 +19,14 @@ Run an app that implements basic browsing functionality (i.e. the ability to loa
 This requires us to implement enough of the <webview> component on Gecko to support basic browsing functionality. It may also require us to implement some of the Electron APIs. The app we're using as a "basic browser app" is the webview/browser/ app in https://github.com/hokein/electron-sample-apps.
 
 ## M3: Integrate Node
-**(IN PROGRESS)**
+**(DONE)**
 
 Integrate Node into Positron so it loads the Quick Start and Basic Browser apps via the real Node module loader.
 
 This involves integrating [SpiderNode](https://github.com/mozilla/spidernode) into Positron and modifying Positron to use Node's module loader to load the Electron initialization modules for the main process. It doesn't necessarily require us to integrate Node into the renderer process, since the Quick Start and Basic Browser apps use relatively few Node APIs in that process, and Tofino eschews using Node in the renderer process entirely.
 
 ## M4: Run Tofino
+**(IN PROGRESS)**
 
 Run Tofino in Positron, including its core and experimental browsing functionality.
 
